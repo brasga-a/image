@@ -1,0 +1,20 @@
+[package]
+name = "api_qr_code"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+argon2 = { version = "0.5.3", features = ["password-hash"] }
+axum = { version = "0.8.9", features = ["multipart"] }
+chrono = { version = "0.4.45", features = ["serde"] }
+dotenvy = "0.15.7"
+jsonwebtoken = { version = "10", features = ["aws_lc_rs"] }
+nanoid = "0.5.0"
+rand_core = { version = "0.6", features = ["getrandom"] }
+rustls = { version = "0.23.41", features = ["ring"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.150"
+sqlx = { version = "0.9.0", features = ["postgres", "runtime-tokio", "chrono", "uuid", "tls-rustls", "macros"] }
+tokio = { version = "1.52.3", features = ["full"] }
+tower-http = { version = "0.7.0", features = ["cors"] }
+uuid = { version = "1.23.3", features = ["v4", "serde"] }
